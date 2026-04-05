@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/ConsicaoSimples.iml" filepath="$PROJECT_DIR$/ConsicaoSimples.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EstruturasCondicionais.iml" filepath="$PROJECT_DIR$/EstruturasCondicionais.iml" />
     </modules>
   </component>
 </project>
